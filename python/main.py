@@ -3,7 +3,11 @@ References:
 
 - ElasticSearch: https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables
 - Lucene's Source Code (Java): https://github.com/apache/lucene/blob/main/lucene/core/src/java/org/apache/lucene/search/similarities/BM25Similarity.java
-- 
+
+# TODO: Add
+- Python library rank_bm25: https://github.com/dorianbrown/rank_bm25/blob/master/rank_bm25.py
+- Python library bm25s: https://github.com/xhluca/bm25s/blob/main/bm25s/scoring.py
+- Rust's bm25 implementation: https://github.com/Michael-JB/bm25/blob/main/src/scorer.rs
 """
 
 import math
